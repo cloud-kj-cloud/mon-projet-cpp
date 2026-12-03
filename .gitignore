@@ -1,0 +1,10 @@
+
+# Fichiers générés par CMake
+build/
+
+# Fichiers compilés
+*.o
+*.exe
+
+# Configuration locale de VS Code
+.vscode/
